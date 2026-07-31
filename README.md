@@ -84,9 +84,10 @@ The project includes visualizations for:
 - Netflix Titles Dataset: https://www.kaggle.com/datasets/shivamb/netflix-shows
 - Pandas Documentation: https://pandas.pydata.org/
 - Matplotlib Documentation: https://matplotlib.org/
+- Python Documentation: https://docs.python.org/3/
 
 ## Author
 **Manasvi Sunil Jadhav**
 M.Sc. Economics (Data Analytics)
 Symbiosis School of Economics
-- Python Documentation: https://docs.python.org/3/
+
